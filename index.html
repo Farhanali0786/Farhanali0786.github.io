@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portpolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+</head>
+<body>
+    
+    <header>
+            <div class="container nav">
+      <div class="logo">My<span>Portfolio</span></div>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hi, I am <span>Farhan Ali</span></h1>
+          <h1>and I <span class="text"></span></h1>
+          <br>
+          <p>
+            I design and build modern, responsive, and user-friendly websites using HTML, CSS,
+            and JavaScript. I love turning ideas into clean digital experiences.
+          </p>
+          <div class="hero-buttons">
+            <a href="farhan resume.2.pdf" class="btn btn-primary" target="_blank">View Resume</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div> 
+
+        <div class="hero-card">
+          <img src="farhanphoto.png" alt="">
+          <h3>Farhan Ali</h3>
+          <p>Frontend developer</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">
+          A short introduction about me.
+        </p>
+
+        <div class="about-grid">
+          <div class="glass-card">
+            <h3>Who I Am</h3>
+            <p style="margin-top: 14px; color: var(--muted);">
+              I am a passionate learner currently developing my skills in front-end development. I have worked on small projects like library and e-book websites using HTML, CSS, and JavaScript. I am always looking for opportunities to improve my coding skills and gain real-world experience.
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>Experience</h3>
+            <div class="stats">
+              <div class="stat">
+                <h3>10+</h3>
+                <p>Projects</p>
+              </div>
+              <div class="stat">
+                <h3>2+</h3>
+                <p>Years Learning</p>
+              </div>
+              <div class="stat">
+                <h3>100%</h3>
+                <p>Dedication</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">These are some of the tools and technologies I work with.</p>
+
+        <div class="skills-grid">
+          <div class="skill-item">
+            <h4>HTML</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h4>CSS</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h4>JavaScript</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h4>React Js</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h4>Mysql</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">This is my own projects</p>
+
+        <div class="projects-grid">
+          <div class="glass-card project-card">
+            <img src="my lib img.png" alt="">
+            <p>My library</p>
+            <a href="http://127.0.0.1:5500/bookstore/book.html">E-book store</a>
+            <p>Responsive online store UI with product cards, filters, and smooth navigation.</p>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+
+          <div class="glass-card project-card">
+            <div class="project-image"></div>
+            <img src="weather app.png" alt="">
+            <p>Weather App</p>
+            <p>To get weather, humidity and wind report</p>
+            <span class="tag">JS</span>
+            <span class="tag">DOM</span>
+            <span class="tag">LocalStorage</span>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Send a message or connect through the details below.</p>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info">
+            <h3>Get In Touch</h3>
+            <p><strong>Mail: </strong><a href="Mail to: farhanali829414@gmail.com">farhanali829414@gmail.com</a></p>
+            <p><strong>Phone:</strong><a href="Mobile: 7677843651"> 7677843651</a> </p>
+            <p><strong>Location:</strong> Delhi</p>
+            <p>
+              I am open to internships, freelance work, and collaboration on web projects.
+            </p>
+          </div>
+
+          <div class="glass-card">
+            <form onsubmit="sendMessage(event)">
+              <input type="text" id="name" placeholder="Your Name" required />
+              <input type="email" id="email" placeholder="Your Email" required />
+              <textarea id="message" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 farhan ali. All rights reserved.</p>
+    </div>
+  </footer>
+    <script src="main.js"></script>
+</body>
+</html>
